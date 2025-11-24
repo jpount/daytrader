@@ -1,0 +1,19 @@
+----------------------------------------------------------------
+Mon Nov 24 16:04:01 KST 2025:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.10.1.1 - (1458268): instance a816c00e-019a-b4ad-3365-000022055e90 
+on database directory /Users/JOPOUNT/work/korea/hackathon-week/daytrader/daytrader3-ee6-wlpcfg/shared/resources/data/tradedb with class loader com.ibm.ws.classloading.internal.AppClassLoader@eac05da 
+Loaded from file:/Users/JOPOUNT/work/korea/hackathon-week/daytrader/daytrader3-ee6-wlpcfg/shared/resources/Daytrader3_SampleDerbyLibs/derby-10.10.1.1.jar
+java.vendor=Azul Systems, Inc.
+java.runtime.version=1.8.0_472-b08
+user.dir=/Users/JOPOUNT/work/korea/hackathon-week/daytrader/daytrader3-ee6-wlpcfg/servers/daytrader3_Sample
+os.name=Mac OS X
+os.arch=aarch64
+os.version=15.6.1
+derby.system.home=null
+Database Class Loader started - derby.database.classpath=''
+----------------------------------------------------------------
+Mon Nov 24 16:04:03 KST 2025:
+Shutting down instance a816c00e-019a-b4ad-3365-000022055e90 on database directory /Users/JOPOUNT/work/korea/hackathon-week/daytrader/daytrader3-ee6-wlpcfg/shared/resources/data/tradedb with class loader com.ibm.ws.classloading.internal.AppClassLoader@eac05da 
+----------------------------------------------------------------
+Mon Nov 24 16:04:03 KST 2025: Shutting down Derby engine
+----------------------------------------------------------------

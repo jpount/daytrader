@@ -1,0 +1,80 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+                             http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>net.wasdev.maven.parent</groupId>
+        <artifactId>java7-parent</artifactId>
+        <version>1.3</version>
+    </parent>
+
+    <groupId>net.wasdev.wlp.sample</groupId>
+    <artifactId>daytrader3</artifactId>
+    <packaging>pom</packaging>
+    <version>1.0-SNAPSHOT</version>
+    <name>WAS Liberty Sample - Java EE6 Benchmark Sample</name>
+
+    <licenses>
+        <license>
+            <name>The Apache Software License, Version 2.0</name>
+            <url>https://raw.github.com/WASdev/sample.async.jaxrs/master/LICENSE</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
+
+    <!--<scm>
+        <connection>scm:git:git@github.com:WASdev/sample.async.jaxrs.git</connection>
+        <developerConnection>scm:git@github.com:WASdev/sample.async.jaxrs.git</developerConnection>
+        <url>git@github.com:WASdev/sample.async.jaxrss.git</url>
+    </scm>-->
+
+    <modules>
+
+		<module>daytrader3-ee6-ejb</module>
+		<module>daytrader3-ee6-rest</module>
+		<module>daytrader3-ee6-web</module>
+		<module>daytrader3-ee6</module>
+        <module>daytrader3-ee6-wlpcfg</module>
+    </modules>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.1</version>
+                <configuration>
+                    <source>1.8</source>
+                    <target>1.8</target>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.openrewrite.maven</groupId>
+                <artifactId>rewrite-maven-plugin</artifactId>
+                <version>5.42.0</version>
+                <configuration>
+                    <activeRecipes>
+                        <recipe>org.openrewrite.FindCallGraph</recipe>
+                        <recipe>org.openrewrite.java.search.FindSecrets</recipe>
+                        <recipe>org.openrewrite.java.search.FindDeprecatedUses</recipe>
+                        <recipe>org.openrewrite.java.search.FindImplementations</recipe>
+                    </activeRecipes>
+                    <exportDatatables>true</exportDatatables>
+                    <runOptions>
+                        <activeStyles>none</activeStyles>
+                    </runOptions>
+                </configuration>
+                <dependencies>
+                    <dependency>
+                        <groupId>org.openrewrite.recipe</groupId>
+                        <artifactId>rewrite-all</artifactId>
+                        <version>1.23.0</version>
+                    </dependency>
+                </dependencies>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>
